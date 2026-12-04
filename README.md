@@ -1,21 +1,26 @@
 # Theo Scantlebury - Technical Writing Portfolio
 
-## About Me
+## Technical Writer | Documentation Specialist
 
 I am a technical writer and information technology professional with experience creating user-focused documentation, troubleshooting guides, and instructional materials.
 
 My background includes technical support, system troubleshooting, administrative support, and educational technology.
 
-## Writing Samples
+## Featured Writing Samples
 
-### Windows PC Troubleshooting Guide
-A step-by-step guide for diagnosing and resolving common Windows performance issues.
+### 1. Windows PC Troubleshooting Guide
+   - Step-by-step troubleshooting procedures
+   - Target audience: End users
 
-### Windows Reinstallation Guide
-Instructions for reinstalling Windows on a laptop after the removal of an operating system.
+### 2. Windows Reinstallation Guide
+   - Complete installation and recovery process
+   - Target audience: Entry-level computer users
 
-### Audio Visual Equipment Setup Guide
-Procedures for configuring and operating AV equipment for classroom and meeting environments.
+### 3. Password Reset Guide
+   - User account management procedures
+
+### 4. Audio Visual Equipment Setup Guide
+   - Equipment configuration instructions
 
 ## Skills
 
